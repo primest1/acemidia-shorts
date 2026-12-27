@@ -21,3 +21,12 @@ Mekanik nişinde Türkçe Shorts üretim deposu. Kanal: Acemidia, UCThozUIf_3Jl1
 - Sayıları ve birimleri okunduğu gibi yazıyla yaz (154 N -> "yüz elli dört nyuton"). Her replik kendi sahnesine sığsın; hız 1,15'i geçiyorsa metni kısalt ya da sahneyi uzat.
 - Ekrandaki yazı ile söylenen cümle aynı şeyi anlatsın. Müzik konuşmanın altında kalsın:
   `ffmpeg -i video.mp4 -i a.wav -i v.wav -filter_complex "[2]aresample=48000,highpass=f=80,asplit[v][k];[1]volume=0.4[m];[m][k]sidechaincompress=threshold=0.04:ratio=5:attack=15:release=300[d];[d][v]amix=inputs=2:normalize=0,loudnorm=I=-14:TP=-1.5[a]" -map 0:v -map "[a]" -c:v copy -c:a aac -b:a 192k -ar 48000 -ac 2 cikti.mp4`
+
+## Strateji
+- Hedef: "günlük hayattaki mekanizma neden böyle çalışır?" sorusunun Türkçe adresi olmak. Sıra: önce izlenme oranı, sonra izlenme, sonra abone.
+- Konu seçimi: herkesin elinin değdiği bir nesne + şaşırtan bir soru + tek bir fikir. Soyut konuyu bir nesneye bağla.
+- Seri: Ali karakteri her videoda geri gelir ve bir sorunla karşılaşır. Aynı renkler ve yazı tipi kanalı tanıtır.
+- İlk 28 gün günde 1 video. Her hafta tek bir şeyi dene (açılış cümlesi, süre ya da konu türü) ve durum.json içine "denemeler" olarak yaz; birden fazla şeyi aynı anda değiştirme.
+- Pazartesi: izlenme oranı ve izlenmeye göre en iyi konunun devamını sıraya ekle, en zayıf türü azalt. Az veriyle kesin sonuç çıkarma.
+- Günlük sayı, kalite kontrolü aksamıyorsa ve ek videolar ortalamayı düşürmüyorsa artar.
+- Yanıltıcı başlık, satın alınmış izlenme/abone, başkasının videosunu kopyalama, toplu yorum yok.
