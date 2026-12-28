@@ -13,17 +13,29 @@
    "konu": "Makara 100 kg'ı nasıl hafifletir",
    "youtube_id": "XjuzPOiemXA",
    "gorunurluk": "public"
+  },
+  {
+   "tarih": "2026-12-28",
+   "konu": "Kaldıraç: kapı kolu neden menteşeden uzakta",
+   "youtube_id": "IsSdtGbZHqs",
+   "gorunurluk": "public"
   }
  ],
  "siradaki_konular": [
+  "Vida aslında neden bir rampadır",
   "Tork ile beygir gücü arasındaki fark",
   "Diferansiyel olmasa araba neden zor döner",
-  "Vida aslında neden bir rampadır",
   "Hidrolik kriko arabayı nasıl kaldırır",
   "Rulman sürtünmeyi nasıl azaltır",
-  "Kaldıraç: uzun kol neden kolay açar",
   "Volan enerjiyi nasıl saklar",
   "Dört zamanlı motor nasıl çalışır",
   "Kam mili dönmeyi nasıl it-çek hareketine çevirir"
+ ],
+ "denemeler": [
+  {
+   "hafta": "2026-12-28",
+   "deneme": "Konu türü: evde herkesin dokunduğu nesneler (kapı, vida). Açılış ve süre aynı kalır.",
+   "sonuc": "bekleniyor"
+  }
  ]
 }
